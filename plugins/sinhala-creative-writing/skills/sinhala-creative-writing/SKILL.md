@@ -63,6 +63,8 @@ Most requests fit one or more of these modes. Do the ones the user is asking for
 - ණ/න, ළ/ල, ශ/ෂ checked for the words in correct-vs-incorrect.md?
 - Any sentence that sounds translated from English? Rewrite it.
 - For a sivpada, run `scripts/sivpada.py`.
+- **Native-reader pass:** reread as a Sinhala teacher, a village grandmother and a Colombo teenager would, and fix whatever would make any of them stop (natural-voice.md §7). Mark lines you're unsure of for the user.
+- If the project has `sinhala-style.md`, follow it. When the user corrects your Sinhala, offer to record the rule there (natural-voice.md §8).
 
 Then run the mechanical checks on files:
 
@@ -71,9 +73,10 @@ python scripts/sinhala_tools.py normalize draft.md --write   # fix ZWJ / split v
 python scripts/lexicon.py check draft.md                      # flags likely misspellings
 ```
 
-`lexicon.py check` proposes alternatives such as කලු → කළු. Review them: the word list
-comes from dictionary definitions and leans classical, so many correct modern words show as
-"not found". Never auto-replace.
+`lexicon.py check` proposes alternatives such as කලු → කළු. Review them before changing anything.
+Common modern and spoken words in `data/common_modern.txt` are never flagged; the rest of the
+list leans classical, so "not found" often means a correct modern word. Never auto-replace.
+When you confirm a flagged word is correct, you may add it to `common_modern.txt`.
 
 ## Tools (scripts/, Python 3 standard library only)
 

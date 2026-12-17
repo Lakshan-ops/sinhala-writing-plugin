@@ -23,6 +23,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 WORD_RE = re.compile(r"[඀-෿‍]+")
+# letter pairs people really confuse; only these trigger "usually spelled" warnings on known words
+CONFUSABLE = [("න", "ණ"), ("ල", "ළ"), ("ශ", "ෂ")]
 SWAPS = [("න", "ණ"), ("ල", "ළ"), ("ශ", "ෂ"), ("ස", "ශ"), ("ද", "ඩ"), ("ත", "ට"), ("ි", "ී"), ("ු", "ූ"), ("ෙ", "ේ"), ("ො", "ෝ")]
 
 
@@ -34,6 +36,17 @@ def load_words():
             w, c = line.rstrip("\n").split("\t")
             words[w] = int(c)
     return words
+
+
+def load_common():
+    """Hand-checked modern/spoken words that are never flagged (data/common_modern.txt)."""
+    out = set()
+    path = os.path.join(DATA, "common_modern.txt")
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            if not line.startswith("#"):
+                out.update(line.split())
+    return out
 
 
 def load_glossary():
@@ -52,9 +65,9 @@ def load_glossary():
     return rows
 
 
-def variants(w):
+def variants(w, pairs=None):
     out = set()
-    for a, b in SWAPS:
+    for a, b in pairs or SWAPS:
         for x, y in ((a, b), (b, a)):
             i = w.find(x)
             while i != -1:
@@ -104,19 +117,22 @@ def main(argv):
             print(f"{p}\t[{g}]\t{m}")
     elif cmd == "check":
         text = open(arg, encoding="utf-8").read()
+        common = load_common()
         seen, missing, suspicious = set(), [], []
         for w in WORD_RE.findall(text):
             w = w.strip("‍")
             if w in seen or len(w) < 2:
                 continue
             seen.add(w)
+            if w in common or known(w, {c: 1 for c in common}):
+                continue
             if not known(w, words):
                 alt = [v for v in variants(w) if v in words]
                 missing.append((w, alt))
             else:
                 # known, but a one-letter variant is far more common (කලු 7 vs කළු 41)
                 c = words.get(w, 0)
-                alt = [v for v in variants(w) if words.get(v, 0) >= max(10, 5 * c)]
+                alt = [v for v in variants(w, CONFUSABLE) if words.get(v, 0) >= max(10, 5 * c) and v not in common]
                 if c and alt:
                     suspicious.append((w, alt))
         print(f"{len(seen)} distinct words, {len(missing)} not found in lexicon.")

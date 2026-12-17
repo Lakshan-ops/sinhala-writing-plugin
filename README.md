@@ -1,3 +1,5 @@
+<img src="plugins/sinhala-creative-writing/.claude-plugin/icon.png" width="96" align="right" alt="">
+
 # Sinhala Creative Writing — Claude Code plugin
 
 **සිංහල නිර්මාණාත්මක ලේඛනය** — a Claude Code plugin that helps you write, proofread and publish
@@ -46,6 +48,26 @@ Just ask, in Sinhala, Singlish or English. For example:
 - `mage meka check karala denna: මම ඊයේ ගෙදර ගියේය.`
 - `Make a Grade 9 Sinhala term test out of 40 with a marking scheme`
 
+## Sounds native, not translated
+
+Before showing you a draft, the plugin rereads it as three Sri Lankan readers would: a Sinhala
+teacher (grammar and spelling), a village grandmother (natural wording, kinship terms) and a
+Colombo teenager (realistic dialogue). It fixes whatever would make any of them stop, and marks
+lines it isn't sure about so you can check them.
+
+### Make it write like you
+
+Add a `sinhala-style.md` file to your project with your own rules, for example:
+
+```markdown
+- Dialogue: Southern speech
+- Say ආච්චි, not ආච්චි අම්මා
+- Children's books: no Pali words
+```
+
+The plugin follows this file over its own defaults. When you correct its Sinhala, it offers to
+add the rule there, so the writing keeps getting closer to your voice.
+
 ## Requirements
 
 - Python 3 (standard library only).
@@ -54,9 +76,17 @@ Just ask, in Sinhala, Singlish or English. For example:
 
 ## Notes
 
-- The spell checker's word list leans classical, so treat its suggestions as hints.
+- The spell checker never flags common modern and spoken words (`data/common_modern.txt`), but its
+  main word list leans classical, so treat other suggestions as hints.
 - Generated grammar answers and exam papers should be reviewed by a Sinhala teacher before use with students.
 - Exam papers are original work and are never branded as from the Department of Examinations.
+
+## Help improve it
+
+The plugin is only as natural as the feedback it gets from native speakers. If a sentence sounds
+wrong, a spelling is flagged by mistake, or you have a better example, please
+[open an issue](https://github.com/Lakshan-ops/sinhala-writing-plugin/issues) or send a pull
+request. Correct words can go straight into `data/common_modern.txt`.
 
 ## Licence
 

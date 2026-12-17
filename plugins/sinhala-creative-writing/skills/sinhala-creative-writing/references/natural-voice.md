@@ -63,6 +63,41 @@ specific, real details, not generic "a city" or "a village".
 - Read the passage aloud in your head. If it would sound odd from a Sri Lankan radio
   narrator (ගුවන් විදුලි නාට්‍ය), rewrite it.
 
+## 7. The native-reader pass
+
+After drafting, reread the whole piece as three real Sri Lankan readers would, one at a time,
+and fix every line that would make any of them stop:
+
+- **A Sinhala teacher (ගුරුතුමිය):** spots agreement errors, ණ/න and ළ/ල slips, and spoken words
+  inside formal narration.
+- **A grandmother from a village (ගමේ ආච්චි):** spots words nobody says, English-shaped
+  sentences, and a "you" where she'd use a kinship term. If she'd say it differently, use her version.
+- **A teenager in Colombo:** spots dialogue that's too stiff. Young people mix English words
+  (ෆෝන් එක, ඕකේ, සොරි) and drop endings (මං යනවා නේ). Use that only in their dialogue, never in narration.
+
+Machine-written Sinhala usually gives itself away in these ways:
+
+| Tell ✗ | Native ✓ |
+|---|---|
+| Every sentence the same length, all ending in ය. | Mix long flowing sentences (-මින්, -ලා) with short ones. |
+| Abstract feelings: ඔහුට දුකක් දැනුණි. | Show the body or the scene: ඔහුගේ උගුර හිර විය. |
+| Grand words in plain scenes: හිරු දිවාකරයා ලෙස බැබළිණි. | Plain words where life is plain: ඉර පායා තිබිණි. |
+| Generic settings: a "village", a "city". | Name them: කොස් ගස, හන්දියේ කඩේ, බස් එක, පොළ. |
+| Characters talk in full written sentences: "මම ගෙදර යමි." | "මං ගෙදර යනවා." |
+| Every sentence starts with its subject. | Start with time, place or the object: ඊයේ හවස …, ඒ පොත …. |
+| Endings that explain the moral. | Stop at a strong image; Sinhala readers infer the rest. |
+
+If you aren't sure a phrase is natural, choose the simpler, more common wording. A plain line
+that's right is better than a beautiful one that's off. Mark anything you're unsure of for the user to check.
+
+## 8. Learning the user's own Sinhala
+
+Usage varies by region, generation and family. If the project folder has a `sinhala-style.md`
+file, read it before writing and follow it over these notes. When the user corrects your Sinhala
+("we don't say it like that"), apply the fix, then offer to add the rule to `sinhala-style.md`
+(e.g. "use ආච්චි, not ආච්චි අම්මා", "dialogue: Southern speech, ගෙදරට not ගෙදර"). Over time this
+makes the writing sound like the user's own voice.
+
 ## Self-check before handing over a draft
 
 1. Did any sentence start life as an English sentence? Rewrite it in Sinhala form.
@@ -70,3 +105,4 @@ specific, real details, not generic "a city" or "a village".
 3. Are there passives with විසින් / ලබනවා that aren't needed?
 4. Is there at least some local, concrete detail?
 5. Does the dialogue sound like people actually talk in Sri Lanka today?
+6. Did you do the native-reader pass (§7) with all three readers?

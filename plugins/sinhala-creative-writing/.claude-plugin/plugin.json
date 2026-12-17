@@ -1,6 +1,6 @@
 {
   "name": "sinhala-creative-writing",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Write, proofread and publish Sinhala (සිංහල) poems, stories and books with correct grammar and natural voice, export to PDF/Word/EPUB with proper Sinhala fonts, and set O/L and A/L style Sinhala exam papers with marking schemes.",
   "author": {
     "name": "Lakshan-ops"
@@ -13,5 +13,6 @@
     "exam-papers"
   ],
   "license": "MIT AND CC-BY-SA-4.0 AND OFL-1.1",
-  "repository": "https://github.com/Lakshan-ops/sinhala-writing-plugin"
+  "repository": "https://github.com/Lakshan-ops/sinhala-writing-plugin",
+  "icon": ".claude-plugin/icon.png"
 }
