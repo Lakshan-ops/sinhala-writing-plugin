@@ -1,0 +1,17 @@
+{
+  "name": "sinhala-writing",
+  "owner": { "name": "Lakshan-ops" },
+  "metadata": {
+    "description": "Sinhala (සිංහල) creative writing, proofreading, exam papers and book export for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "sinhala-creative-writing",
+      "source": "./plugins/sinhala-creative-writing",
+      "description": "Write, proofread and publish Sinhala poems, stories and books, and set Sinhala exam papers with marking schemes.",
+      "version": "1.0.0",
+      "category": "writing",
+      "keywords": ["sinhala", "සිංහල", "sri-lanka", "creative-writing", "poetry", "exam-papers"]
+    }
+  ]
+}
