@@ -5,6 +5,39 @@
 **සිංහල නිර්මාණාත්මක ලේඛනය** — a Claude Code plugin that helps you write, proofread and publish
 in Sinhala, the way a skilled Sri Lankan writer would.
 
+## Why I built this
+
+Sinhala is spoken by about 17 million people, but AI tools still treat it as an afterthought.
+When I tried to write Sinhala with AI, I kept running into the same problems:
+
+- **It sounds translated.** The sentences are grammatical but plainly thought in English first.
+  A Sinhala reader notices at once.
+- **Written and spoken Sinhala get mixed up.** Sinhala has two grammars: formal written
+  (මම යමි, ඔහු ගියේ ය) and everyday spoken (මං යනවා, එයා ගියා). AI mixes them in one sentence,
+  writes dialogue in stiff textbook Sinhala, or puts spoken words into formal narration.
+- **One letter changes the meaning.** මල is a flower, මළ means dead. කල is time, කළ means did.
+  Verbs must agree with the subject in person, number and gender. These are the mistakes a
+  teacher marks first, and AI makes them often.
+- **Fonts break.** Export Sinhala to PDF with many tools and the vowel signs detach or
+  conjuncts like ශ්‍රී and ප්‍ර fall apart. Many presses and old files still use the legacy FM fonts,
+  which don't copy or search properly.
+- **Teachers have no help setting papers.** Making a Sinhala term test or model paper, with a
+  marking scheme that adds up, takes hours.
+
+So I built a plugin that gives Claude what a good Sinhala writer and teacher already know: the
+grammar rules, the difference between the written and spoken language, how real people talk,
+poetic forms like the සිව්පද, how exam papers are structured and marked, and tools that export
+Sinhala correctly. It's for anyone in Sri Lanka who wants to write a poem, a story or a book in
+Sinhala, and for teachers making papers for their students.
+
+## Who it's for
+
+- **Writers and poets** drafting කවි, කෙටිකතා or a full novel, who want natural Sinhala and a print-ready book.
+- **Teachers and tutors** setting O/L, A/L or school term-test papers with a marking scheme.
+- **Students** who want their Sinhala corrected with the rule explained.
+- **Anyone typing in Singlish** (`mama gedara giyaa`) who wants proper Sinhala script.
+- **People with old FM-font documents** that need converting to Unicode.
+
 ## What it does
 
 - **Poems (කවි):** සිව්පද with a rhyme (එළිසම) and line-length checker, නිසඳැස්, song lyrics, children's rhymes.
